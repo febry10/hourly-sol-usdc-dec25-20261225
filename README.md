@@ -1,5 +1,9 @@
 # Washout Dip Reclaim — Hourly SOL/USDC Paper Trading Challenge (Dec 25)
 
+![make.fun](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc.svg)
+![Rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/febry10/hourly-sol-usdc-dec25-20261225/rank.svg)
+![Reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/febry10/hourly-sol-usdc-dec25-20261225/reward.svg)
+
 Entry for the make.fun bounty
 [Hourly SOL/USDC Paper Trading Challenge (Dec 25)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc)
 ($2.01, top 5 share the pool). Harness: `bars-replay/v1`, Python 3.13, stdlib only.
